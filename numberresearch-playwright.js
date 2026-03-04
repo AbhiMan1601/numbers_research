@@ -1,7 +1,7 @@
 const { chromium } = require("playwright");
 
 const SITE_URL = "https://numberresearch.xyz/";
-const startNumber = BigInt(process.env.START_NUMBER ?? "100000000000000000");
+const startNumber = BigInt(process.env.START_NUMBER ?? "100000000000000000001234");
 const delayMs = Number(process.env.DELAY_MS ?? "0");
 const headless = process.env.HEADLESS === "true";
 
